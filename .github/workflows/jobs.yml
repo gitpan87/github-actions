@@ -6,6 +6,7 @@ on:
       - completed
 jobs:
   validate-html:
+    if: ${{github.event.workflow_run.conclusion == 'success'}}  # if the first workflow is successful then only this job will run else skip. but if the first workflow fails then this job will not run and will be skipped.
     runs-on: ubuntu-latest
 
     steps:
