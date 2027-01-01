@@ -8,4 +8,7 @@ jobs:
         run: echo "hello this is first workflow in github action"
       - name:  Bye github action
         run: echo "Bye github action"
+
+      - name: fail job intenionally
+        run: exit 1
   
